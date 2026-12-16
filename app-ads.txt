@@ -1,0 +1,4 @@
+# app-ads.txt for Cogline Games (https://coglinegames.github.io)
+# Authorized sellers of ads in our apps. After registering Gearwell in AdMob,
+# replace this comment with the line AdMob shows you, which looks like:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

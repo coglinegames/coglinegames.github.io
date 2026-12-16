@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Cogline Games</title>
+  <g fill="#e8743b" transform="translate(32 30)">
+    <circle r="17"/>
+    <rect x="-5" y="-25" width="10" height="11" rx="2"/>
+    <rect x="-5" y="-25" width="10" height="11" rx="2" transform="rotate(45)"/>
+    <rect x="-5" y="-25" width="10" height="11" rx="2" transform="rotate(90)"/>
+    <rect x="-5" y="-25" width="10" height="11" rx="2" transform="rotate(135)"/>
+    <rect x="-5" y="-25" width="10" height="11" rx="2" transform="rotate(180)"/>
+    <rect x="-5" y="-25" width="10" height="11" rx="2" transform="rotate(225)"/>
+    <rect x="-5" y="-25" width="10" height="11" rx="2" transform="rotate(270)"/>
+    <rect x="-5" y="-25" width="10" height="11" rx="2" transform="rotate(315)"/>
+  </g>
+  <circle cx="32" cy="30" r="7" fill="#12161c"/>
+  <rect x="4" y="56" width="56" height="5" rx="2.5" fill="#f2b134"/>
+</svg>
